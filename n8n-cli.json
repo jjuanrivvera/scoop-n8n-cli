@@ -1,12 +1,12 @@
 {
-    "version": "0.6.11",
+    "version": "0.6.12",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/n8n-cli/releases/download/v0.6.11/n8n-cli_0.6.11_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/n8n-cli/releases/download/v0.6.12/n8n-cli_0.6.12_windows_amd64.zip",
             "bin": [
                 "n8nctl.exe"
             ],
-            "hash": "6989110fe52f7c6fc6cdec007c10103b398cae4b2fe0b83364e4c0e584860813"
+            "hash": "e50ad7bbb915af60749d37cc2efcecb2fb2e605ce9885a83743a449a490ad5e4"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/n8n-cli",
